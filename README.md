@@ -1,4 +1,4 @@
-![logo](https://github.com/aroraruchika-sys/aroraruchika-sys/blob/main/git..png)
+![logo]()
 <h1 align="center">Hi 👋, I'm Ruchika</h1>
 <h3 align="left">Connect with me:</h3>
 
